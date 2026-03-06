@@ -1,0 +1,60 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* navbar start */
+:root{
+    --blue:#1090CB ;
+}
+
+
+.btnn{
+    color: white;
+    background-color: var(--blue)!important;
+}
+.homee{
+    color: var(--blue) !important;
+    
+}
+/* navbar end */
+/* hero sec start */
+
+
+.main{
+    background-image: url(./images/Rectangle\ 4.png);
+    position: relative;
+    
+}
+.vectorr{
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+
+}
+.vectorr-2{
+    position: absolute;
+    bottom: -150px;
+    left: 0%;
+}
+.hero-img{
+    width: 597px !important;
+    height: 763px !important;
+    
+} 
+
+.seo{
+    background-image: url(./images/Rectangle\ 7.png);
+    width: 83px;
+}
+
+/* hero sec end */
+
+@media screen and (max-width:480px) {
+    .hero-img img{
+        width: 100% !important;
+
+    }
+}
+    
